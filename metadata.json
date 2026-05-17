@@ -1,0 +1,6 @@
+{
+  "name": "RestoMaster AI",
+  "description": "SaaS moderne pour restaurants avec menu QR, dashboard admin et IA Gemini.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
